@@ -1,0 +1,1485 @@
+{
+    "Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://80522476298415",
+        "Rarity": "Uncommon",
+        "PlacePrice": 300,
+        "Max": 8,
+        "Offset": 0.3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 20,
+                "Cooldown": 1
+            },
+            {
+                "Price": 500,
+                "Range": 12,
+                "Damage": 25,
+                "Cooldown": 1
+            },
+            {
+                "Price": 750,
+                "Range": 14,
+                "Damage": 30,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1250,
+                "Range": 15,
+                "Damage": 30,
+                "Cooldown": 0.75
+            }
+        ]
+    },
+    "Chica": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://101036791940515",
+        "Rarity": "Uncommon",
+        "PlacePrice": 500,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 25,
+                "Cooldown": 2
+            },
+            {
+                "Price": 800,
+                "Range": 10,
+                "Damage": 30,
+                "Cooldown": 2
+            },
+            {
+                "Price": 1200,
+                "Range": 12,
+                "Damage": 30,
+                "Cooldown": 2
+            },
+            {
+                "Price": 1500,
+                "Range": 14,
+                "Damage": 30,
+                "Cooldown": 1.5
+            }
+        ]
+    },
+        "Marionette's Puppeteer": {
+        "Type": "AOE",
+        "Image": "rbxassetid://18151575297",
+        "Rarity": "Nightmare",
+        "PlacePrice": 10000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.7,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 400,
+                "Cooldown": 2
+            },
+            {
+                "Price": 12000,
+                "Range": 17,
+                "Damage": 700,
+                "Cooldown": 2
+            },
+            {
+                "Price": 15000,
+                "Range": 19,
+                "Damage": 1000,
+                "Cooldown": 2
+            },
+            {
+                "Price": 20000,
+                "Range": 21,
+                "Damage": 1200,
+                "Cooldown": 1.5
+            }
+        ]
+    },
+    "Blighted Endo Freddy": {
+        "Type": "AOE",
+        "Image": "rbxassetid://18151573285",
+        "Rarity": "Nightmare",
+        "PlacePrice": 20000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 15,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 30000,
+                "Range": 15,
+                "Damage": 20,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 40000,
+                "Range": 20,
+                "Damage": 30,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 50000,
+                "Range": 25,
+                "Damage": 40,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+    "Baker Toy Chica": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://18161347460",
+        "Rarity": "Epic",
+        "PlacePrice": 800,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 30,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1400,
+                "Range": 18,
+                "Damage": 45,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2000,
+                "Range": 22,
+                "Damage": 60,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2500,
+                "Range": 25,
+                "Damage": 75,
+                "Cooldown": 0.8
+            }
+        ]
+    },
+    "Foxy": {
+        "Type": "Melee",
+        "Image": "rbxassetid://16620218689",
+        "Rarity": "Rare",
+        "PlacePrice": 600,
+        "Offset": 0.65,
+        "Max": 5,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 7,
+                "Damage": 30,
+                "Cooldown": 1
+            },
+            {
+                "Price": 800,
+                "Range": 8,
+                "Damage": 40,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1200,
+                "Range": 9,
+                "Damage": 50,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2000,
+                "Range": 10,
+                "Damage": 50,
+                "Cooldown": 0.75
+            }
+        ]
+    },
+    "Bonnie": {
+        "Type": "Continuous",
+        "Image": "rbxassetid://16620268084",
+        "Rarity": "Mythic",
+        "PlacePrice": 7500,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.3,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 18,
+                "Damage": 10,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 15000,
+                "Range": 20,
+                "Damage": 15,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 25000,
+                "Range": 23,
+                "Damage": 20,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 35000,
+                "Range": 26,
+                "Damage": 25,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+    "Withered Chica": {
+        "Type": "Single",
+        "Image": "rbxassetid://16632209265",
+        "Rarity": "Rare",
+        "PlacePrice": 800,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 50,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1200,
+                "Range": 12,
+                "Damage": 75,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1500,
+                "Range": 15,
+                "Damage": 100,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2500,
+                "Range": 15,
+                "Damage": 125,
+                "Cooldown": 0.9
+            }
+        ]
+    },
+    "Withered Foxy": {
+        "Type": "Dual",
+        "Image": "rbxassetid://16632135968",
+        "Rarity": "Epic",
+        "PlacePrice": 1200,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.7,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 50,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1800,
+                "Range": 18,
+                "Damage": 75,
+                "Cooldown": 1
+            },
+            {
+                "Price": 3000,
+                "Range": 20,
+                "Damage": 100,
+                "Cooldown": 0.75
+            },
+            {
+                "Price": 5000,
+                "Range": 20,
+                "Damage": 150,
+                "Cooldown": 0.75
+            }
+        ]
+    },
+    "Withered Freddy": {
+        "Type": "Continuous",
+        "Image": "rbxassetid://16632239120",
+        "Rarity": "Mythic",
+        "PlacePrice": 5000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 14,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 10000,
+                "Range": 15,
+                "Damage": 18,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 15000,
+                "Range": 20,
+                "Damage": 25,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 25000,
+                "Range": 20,
+                "Damage": 30,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+    "Withered Bonnie": {
+        "Type": "Single",
+        "Image": "rbxassetid://122802088206523",
+        "Rarity": "Mythic",
+        "PlacePrice": 20000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.25,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 22,
+                "Damage": 25,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 35000,
+                "Range": 28,
+                "Damage": 30,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 50000,
+                "Range": 32,
+                "Damage": 40,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 70000,
+                "Range": 35,
+                "Damage": 50,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+    "Toy Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://16781095520",
+        "Rarity": "Rare",
+        "PlacePrice": 800,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.3,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 40,
+                "Cooldown": 2
+            },
+            {
+                "Price": 1000,
+                "Range": 12,
+                "Damage": 60,
+                "Cooldown": 2
+            },
+            {
+                "Price": 1500,
+                "Range": 15,
+                "Damage": 80,
+                "Cooldown": 1.5
+            },
+            {
+                "Price": 2000,
+                "Range": 15,
+                "Damage": 100,
+                "Cooldown": 1.5
+            }
+        ]
+    },
+    "Shadow Bonnie": {
+        "Type": "AOE",
+        "Image": "rbxassetid://132962602464746",
+        "Rarity": "Nightmare",
+        "PlacePrice": 3500,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.3,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 13,
+                "Damage": 18,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 5000,
+                "Range": 18,
+                "Damage": 23,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 6000,
+                "Range": 23,
+                "Damage": 28,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 7500,
+                "Range": 26,
+                "Damage": 32,
+                "Cooldown": 0.1
+            }
+        ]
+    },
+    "Toy Bonnie": {
+        "Type": "Dual",
+        "Image": "rbxassetid://16780983603",
+        "Rarity": "Epic",
+        "PlacePrice": 1000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 40,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1600,
+                "Range": 15,
+                "Damage": 50,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2000,
+                "Range": 18,
+                "Damage": 60,
+                "Cooldown": 1
+            },
+            {
+                "Price": 3000,
+                "Range": 20,
+                "Damage": 75,
+                "Cooldown": 0.75
+            }
+        ]
+    },
+    "Toy Chica": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://16781017510",
+        "Rarity": "Epic",
+        "PlacePrice": 1250,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -0.7,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 100,
+                "Cooldown": 3
+            },
+            {
+                "Price": 2500,
+                "Range": 15,
+                "Damage": 125,
+                "Cooldown": 3
+            },
+            {
+                "Price": 4000,
+                "Range": 15,
+                "Damage": 150,
+                "Cooldown": 2
+            },
+            {
+                "Price": 6000,
+                "Range": 17,
+                "Damage": 150,
+                "Cooldown": 1.5
+            }
+        ]
+    },
+    "Shadow Freddy": {
+        "Type": "AOE",
+        "Image": "rbxassetid://17270065249",
+        "Rarity": "Secret",
+        "PlacePrice": 15000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 10,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 25000,
+                "Range": 14,
+                "Damage": 12,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 30000,
+                "Range": 16,
+                "Damage": 15,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 50000,
+                "Range": 18,
+                "Damage": 18,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+     "Balloon Boy": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://16781077553",
+        "Rarity": "Mythic",
+        "PlacePrice": 5000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 200,
+                "Cooldown": 4
+            },
+            {
+                "Price": 10000,
+                "Range": 15,
+                "Damage": 250,
+                "Cooldown": 3.5
+            },
+            {
+                "Price": 15000,
+                "Range": 18,
+                "Damage": 300,
+                "Cooldown": 3
+            },
+            {
+                "Price": 25000,
+                "Range": 25,
+                "Damage": 350,
+                "Cooldown": 3
+            }
+        ]
+    },
+    "Golden Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://17629034232",
+        "Rarity": "Mythic",
+        "PlacePrice": 4000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 125,
+                "Cooldown": 1.5
+            },
+            {
+                "Price": 7000,
+                "Range": 18,
+                "Damage": 150,
+                "Cooldown": 1.25
+            },
+            {
+                "Price": 10000,
+                "Range": 20,
+                "Damage": 200,
+                "Cooldown": 1
+            },
+            {
+                "Price": 15000,
+                "Range": 20,
+                "Damage": 250,
+                "Cooldown": 1
+            }
+        ]
+    },
+    "Withered Golden Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://16781122207",
+        "Rarity": "Secret",
+        "PlacePrice": 3000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 200,
+                "Cooldown": 1.5
+            },
+            {
+                "Price": 4000,
+                "Range": 18,
+                "Damage": 250,
+                "Cooldown": 1.25
+            },
+            {
+                "Price": 6000,
+                "Range": 20,
+                "Damage": 300,
+                "Cooldown": 1.25
+            },
+            {
+                "Price": 9000,
+                "Range": 20,
+                "Damage": 350,
+                "Cooldown": 1
+            }
+        ]
+    },
+    "Endo 02": {
+        "Type": "Single",
+        "Image": "rbxassetid://17690383931",
+        "Rarity": "Secret",
+        "PlacePrice": 600,
+        "Max": 4,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -0.5,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 30,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 1200,
+                "Range": 18,
+                "Damage": 35,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 1600,
+                "Range": 22,
+                "Damage": 45,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 2200,
+                "Range": 25,
+                "Damage": 60,
+                "Cooldown": 0.3
+            }
+        ]
+    },
+    "Plane Boy": {
+        "Type": "Continuous",
+        "Image": "rbxassetid://17689713814",
+        "Rarity": "Secret",
+        "PlacePrice": 20000,
+        "Offset": 2,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 35,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 30000,
+                "Range": 30,
+                "Damage": 45,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 40000,
+                "Range": 35,
+                "Damage": 60,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 50000,
+                "Range": 40,
+                "Damage": 65,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+    "Rockin Bonnie": {
+        "Type": "AOE",
+        "Image": "rbxassetid://17689695988",
+        "Rarity": "Secret",
+        "PlacePrice": 500,
+        "Max": 5,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 10,
+                "Cooldown": 0.75
+            },
+            {
+                "Price": 800,
+                "Range": 18,
+                "Damage": 17,
+                "Cooldown": 0.75
+            },
+            {
+                "Price": 1200,
+                "Range": 20,
+                "Damage": 20,
+                "Cooldown": 0.75
+            },
+            {
+                "Price": 1600,
+                "Range": 20,
+                "Damage": 28,
+                "Cooldown": 0.75
+            }
+        ]
+    },
+    "Marionette's Puppeteer": {
+        "Type": "AOE",
+        "Image": "rbxassetid://18151575297",
+        "Rarity": "Nightmare",
+        "PlacePrice": 10000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.7,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 400,
+                "Cooldown": 2
+            },
+            {
+                "Price": 12000,
+                "Range": 17,
+                "Damage": 700,
+                "Cooldown": 2
+            },
+            {
+                "Price": 15000,
+                "Range": 19,
+                "Damage": 1000,
+                "Cooldown": 2
+            },
+            {
+                "Price": 20000,
+                "Range": 21,
+                "Damage": 1200,
+                "Cooldown": 1.5
+            }
+        ]
+    },
+    "Blighted Endo Freddy": {
+        "Type": "AOE",
+        "Image": "rbxassetid://18151573285",
+        "Rarity": "Nightmare",
+        "PlacePrice": 20000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 15,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 30000,
+                "Range": 15,
+                "Damage": 20,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 40000,
+                "Range": 20,
+                "Damage": 30,
+                "Cooldown": 0.05
+            },
+            {
+                "Price": 50000,
+                "Range": 25,
+                "Damage": 40,
+                "Cooldown": 0.05
+            }
+        ]
+    },
+    "Baker Toy Chica": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://18161347460",
+        "Rarity": "Epic",
+        "PlacePrice": 800,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 30,
+                "Cooldown": 1
+            },
+            {
+                "Price": 1400,
+                "Range": 18,
+                "Damage": 45,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2000,
+                "Range": 22,
+                "Damage": 60,
+                "Cooldown": 1
+            },
+            {
+                "Price": 2500,
+                "Range": 25,
+                "Damage": 75,
+                "Cooldown": 0.8
+            }
+        ]
+    },
+    "Summer Toy Bonnie": {
+        "Type": "Slow",
+        "Image": "rbxassetid://18255590026",
+        "Rarity": "Rare",
+        "PlacePrice": 800,
+        "Max": 3,
+        "Passive": {"Name": "Slow", "Description": "Slows enemies"},
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -0.5,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 20,
+                "Cooldown": 1,
+                "Slow": 0.70,
+                "SlowTime": 1
+            },
+            {
+                "Price": 1200,
+                "Range": 16,
+                "Damage": 25,
+                "Cooldown": 1,
+                "Slow": 0.70,
+                "SlowTime": 1
+            },
+            {
+                "Price": 1600,
+                "Range": 17,
+                "Damage": 30,
+                "Cooldown": 1,
+                "Slow": 0.7,
+                "SlowTime": 1
+            },
+            {
+                "Price": 2000,
+                "Range": 18,
+                "Damage": 30,
+                "Cooldown": 0.8,
+                "Slow": 0.6,
+                "SlowTime": 1
+            }
+        ]
+    },
+    "Coco Boy": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://18256042312",
+        "Rarity": "Mythic",
+        "PlacePrice": 6000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 225,
+                "Cooldown": 4
+            },
+            {
+                "Price": 8000,
+                "Range": 15,
+                "Damage": 275,
+                "Cooldown": 3.5
+            },
+            {
+                "Price": 12000,
+                "Range": 18,
+                "Damage": 325,
+                "Cooldown": 3
+            },
+            {
+                "Price": 18000,
+                "Range": 25,
+                "Damage": 400,
+                "Cooldown": 3
+            }
+        ]
+    },
+    "Vendor Toy Chica": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://18256363652",
+        "Rarity": "Mythic",
+        "PlacePrice": 1000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 17,
+                "Damage": 200,
+                "Cooldown": 5
+            },
+            {
+                "Price": 2000,
+                "Range": 19,
+                "Damage": 250,
+                "Cooldown": 5
+            },
+            {
+                "Price": 3500,
+                "Range": 22,
+                "Damage": 300,
+                "Cooldown": 4
+            },
+            {
+                "Price": 5000,
+                "Range": 25,
+                "Damage": 300,
+                "Cooldown": 3
+            }
+        ]
+    },
+    "Seven Seas Foxy": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://18255813345",
+        "Rarity": "Secret",
+        "PlacePrice": 5000,
+        "Max": 4,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.4,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 25,
+                "Damage": 600,
+                "Cooldown": 3.5
+            },
+            {
+                "Price": 7500,
+                "Range": 27,
+                "Damage": 800,
+                "Cooldown": 3.4
+            },
+            {
+                "Price": 10000,
+                "Range": 30,
+                "Damage": 1100,
+                "Cooldown": 3.2
+            },
+            {
+                "Price": 12500,
+                "Range": 30,
+                "Damage": 1350,
+                "Cooldown": 3
+            }
+        ]
+    },
+    "Leviathan Mangle": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://18256011276",
+        "Rarity": "Nightmare",
+        "PlacePrice": 10000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 12,
+                "Damage": 400,
+                "Cooldown": 2
+            },
+            {
+                "Price": 12000,
+                "Range": 15,
+                "Damage": 500,
+                "Cooldown": 1.5
+            },
+            {
+                "Price": 15000,
+                "Range": 18,
+                "Damage": 600,
+                "Cooldown": 1
+            },
+            {
+                "Price": 20000,
+                "Range": 20,
+                "Damage": 750,
+                "Cooldown": 0.5
+            }
+        ]
+    },
+    "Algae FredBear": {
+        "Type": "Single",
+        "Image": "rbxassetid://18255264349",
+        "Rarity": "Secret",
+        "PlacePrice": 3000,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 250,
+                "Cooldown": 2
+            },
+            {
+                "Price": 5000,
+                "Range": 18,
+                "Damage": 350,
+                "Cooldown": 1.5
+            },
+            {
+                "Price": 7000,
+                "Range": 20,
+                "Damage": 500,
+                "Cooldown": 1.25
+            },
+            {
+                "Price": 10000,
+                "Range": 25,
+                "Damage": 650,
+                "Cooldown": 1
+            }
+        ]
+    },
+    "Hawaii Endo 02": {
+        "Type": "Support",
+        "Image": "rbxassetid://18255863130",
+        "Rarity": "Epic",
+        "PlacePrice": 1000,
+        "NoEnemyAttack": true,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.05
+            },
+            {
+                "Price": 1200,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.1
+            },
+            {
+                "Price": 1400,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.15
+            },
+            {
+                "Price": 1800,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.2
+            }
+        ]
+    },
+    "Rad Freddy": {
+        "Type": "Single",
+        "Image": "rbxassetid://18258392627",
+        "Rarity": "Secret",
+        "PlacePrice": 800,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -1.3,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 30,
+                "Damage": 150,
+                "Cooldown": 3
+            },
+            {
+                "Price": 1200,
+                "Range": 35,
+                "Damage": 220,
+                "Cooldown": 3
+            },
+            {
+                "Price": 1500,
+                "Range": 40,
+                "Damage": 350,
+                "Cooldown": 2.5
+            },
+            {
+                "Price": 2000,
+                "Range": 45,
+                "Damage": 500,
+                "Cooldown": 2
+            }
+        ]
+    },
+    "Mangle": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://16781119726",
+        "Rarity": "Secret",
+        "PlacePrice": 12500,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -0.2,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 100,
+                "Cooldown": 1.5
+            },
+            {
+                "Price": 20000,
+                "Range": 17,
+                "Damage": 150,
+                "Cooldown": 1.25
+            },
+            {
+                "Price": 25000,
+                "Range": 20,
+                "Damage": 200,
+                "Cooldown": 1
+            },
+            {
+                "Price": 30000,
+                "Range": 22,
+                "Damage": 250,
+                "Cooldown": 0.75
+            }
+        ]
+    },
+        "Puppet": {
+        "Type": "Pierce",
+        "Image": "rbxassetid://17802016570",
+        "Rarity": "Secret",
+        "PlacePrice": 10000,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": -1.9,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 30,
+                "Damage": 500,
+                "Cooldown": 7
+            },
+            {
+                "Price": 15000,
+                "Range": 35,
+                "Damage": 600,
+                "Cooldown": 6
+            },
+            {
+                "Price": 20000,
+                "Range": 40,
+                "Damage": 700,
+                "Cooldown": 5.5
+            },
+            {
+                "Price": 25000,
+                "Range": 45,
+                "Damage": 800,
+                "Cooldown": 5
+            }
+        ]
+    },
+        "Endo": {
+        "Type": "Support",
+        "Image": "rbxassetid://17851638702",
+        "Rarity": "Secret",
+        "PlacePrice": 1000,
+        "NoEnemyAttack": true,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.06
+            },
+            {
+                "Price": 1700,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.12
+            },
+            {
+                "Price": 2200,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.18
+            },
+            {
+                "Price": 2500,
+                "Range": 15,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.24
+            }
+        ]
+    },
+     "Pirate Withered Foxy": {
+        "Type": "Single",
+        "Image": "rbxassetid://17851205149",
+        "Rarity": "Secret",
+        "PlacePrice": 500,
+        "Offset": 0.55,
+        "Max": 3,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 25,
+                "Cooldown": 0.5
+            },
+            {
+                "Price": 800,
+                "Range": 18,
+                "Damage": 35,
+                "Cooldown": 0.4
+            },
+            {
+                "Price": 1400,
+                "Range": 20,
+                "Damage": 40,
+                "Cooldown": 0.3
+            },
+            {
+                "Price": 2000,
+                "Range": 20,
+                "Damage": 50,
+                "Cooldown": 0.3
+            }
+        ]
+    },
+    "Patriot Freddy": {
+        "Type": "Explosion",
+        "Image": "rbxassetid://18326604996",
+        "Rarity": "Secret",
+        "PlacePrice": 300,
+        "Max": 4,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Offset": 0.5,
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 100,
+                "Cooldown": 4
+            },
+            {
+                "Price": 500,
+                "Range": 18,
+                "Damage": 150,
+                "Cooldown": 3.8
+            },
+            {
+                "Price": 800,
+                "Range": 20,
+                "Damage": 200,
+                "Cooldown": 3.7
+            },
+            {
+                "Price": 1200,
+                "Range": 22,
+                "Damage": 250,
+                "Cooldown": 3.5
+            }
+        ]
+    }
+}
